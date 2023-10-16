@@ -1,5 +1,5 @@
 1. Implement an exhaustive search SAT solver, for reference.
-   * Target: 16 October
+   * Target: 16 October [done on schedule].
 2. Implement a fuzz testing for SAT, independent on the solver used. It will validate success results.
    * Target: 17 October
 3. Implement a simple CDCL SAT solver, use the fuzz-testing from above to test it. Compare failure with exhaustive SAT failure.
