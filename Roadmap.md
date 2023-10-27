@@ -5,7 +5,7 @@
 3. Implement a simple CDCL SAT solver, use the fuzz-testing from above to test it. Compare failure with exhaustive SAT failure.
    * Target: 24 October [done on schedule]
 4. Implement DIMACS parser and integrate it with the SAT solvers.
-   * Target: 26 October
+   * Target: 26 October [done one day late]
 5. Extend the SAT solver to support Boolean-SAT but with non-binary domains.
    1. The solver proper.
       * Target: 29 October
