@@ -8,7 +8,7 @@
    * Target: 26 October [done one day late]
 5. Extend the SAT solver to support Boolean-SAT but with non-binary domains.
    1. The solver proper.
-      * Target: 29 October
+      * Target: 29 October [done late]
    2. Fuzzing for the solver, for the satisfied solutions.
    3. Fuzzing for the unsatisfied solutions (requires converting signed-CNF to Bool-SAT and making sure that the Bool-SAT also fails).
 6. Extend the SAT solver to support Many-Valued SAT.
